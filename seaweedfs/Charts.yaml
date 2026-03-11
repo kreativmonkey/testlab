@@ -1,0 +1,8 @@
+apiVersion: v2
+name: seaweedfs-gitops
+description: A Helm chart for deploying SeaweedFS via ArgoCD
+version: 1.0.0
+dependencies:
+  - name: seaweedfs
+    version: 3.62.2 # Durch die gewünschte offizielle SeaweedFS Chart-Version ersetzen
+    repository: https://seaweedfs.github.io/seaweedfs/helm

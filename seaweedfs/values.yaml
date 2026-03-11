@@ -1,0 +1,18 @@
+seaweedfs:
+  master:
+    enabled: true
+    replicas: 1
+    # persistence:
+    #   enabled: true
+    #   size: 1Gi
+  volume:
+    enabled: true
+    replicas: 1
+    # persistence:
+    #   enabled: true
+    #   size: 10Gi
+  filer:
+    enabled: true
+    replicas: 1
+  s3:
+    enabled: true
